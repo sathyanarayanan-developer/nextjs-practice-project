@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f8fa;
+  --foreground: #182230;
 }
 
 @theme inline {
@@ -12,15 +12,149 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.avatar {
+  display: flex;
+  height: 30px;
+  width: 30px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.avatar-rose {
+  background: #fce7e9;
+  color: #a83c55;
+}
+
+.avatar-blue {
+  background: #e2efff;
+  color: #315e9d;
+}
+
+.avatar-amber {
+  background: #fff0d7;
+  color: #936018;
+}
+
+.avatar-violet {
+  background: #eee8ff;
+  color: #6848a1;
+}
+
+.avatar-green {
+  background: #e2f1e4;
+  color: #356742;
+}
+
+.stat-icon {
+  display: flex;
+  height: 34px;
+  width: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+}
+
+.stat-icon-blue {
+  background: #eaf2ff;
+  color: #4775c7;
+}
+
+.stat-icon-amber {
+  background: #fff4df;
+  color: #c28a28;
+}
+
+.stat-icon-violet {
+  background: #f0ebff;
+  color: #7556b5;
+}
+
+.stat-icon-green {
+  background: #e8f4e8;
+  color: #4a854b;
+}
+
+.stat-trend {
+  border-radius: 9999px;
+  padding: 4px 7px;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stat-trend-blue,
+.stat-trend-green {
+  background: #edf7ee;
+  color: #47834d;
+}
+
+.stat-trend-amber {
+  background: #fff6e8;
+  color: #a87827;
+}
+
+.stat-trend-violet {
+  background: #f2effa;
+  color: #7763a5;
+}
+
+.priority {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.priority-high {
+  background: #fff0ef;
+  color: #c4443b;
+}
+
+.priority-medium {
+  background: #fff6e5;
+  color: #a9781d;
+}
+
+.priority-low {
+  background: #f2f4f7;
+  color: #667085;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9999px;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-progress {
+  background: #eef4ff;
+  color: #4772b8;
+}
+
+.status-pending {
+  background: #fff7e8;
+  color: #a87a27;
+}
+
+.status-completed {
+  background: #edf7ee;
+  color: #47834d;
 }
